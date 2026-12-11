@@ -1,0 +1,283 @@
+{
+  "dataset": "04 Tweets - VADER sentiment",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "n_train": 6750,
+  "n_test": 2250,
+  "n_qubits": 6,
+  "qnn_layers": 3,
+  "qnn_epochs": 30,
+  "majority_class_baseline_acc": 0.3333,
+  "results": [
+    {
+      "model": "QNN (PennyLane VQC)",
+      "accuracy": 0.5778,
+      "f1_macro": 0.5776,
+      "confusion_matrix": [
+        [
+          404,
+          247,
+          99
+        ],
+        [
+          177,
+          511,
+          62
+        ],
+        [
+          155,
+          210,
+          385
+        ]
+      ],
+      "roc_auc": 0.7587,
+      "train_seconds": 246.0,
+      "trainable_params": 60
+    },
+    {
+      "model": "Logistic Regression (classical)",
+      "accuracy": 0.5836,
+      "f1_macro": 0.5836,
+      "confusion_matrix": [
+        [
+          429,
+          168,
+          153
+        ],
+        [
+          203,
+          418,
+          129
+        ],
+        [
+          151,
+          133,
+          466
+        ]
+      ],
+      "roc_auc": 0.7626,
+      "trainable_params": 21
+    },
+    {
+      "model": "MLP 1x16 (classical NN)",
+      "accuracy": 0.5867,
+      "f1_macro": 0.587,
+      "confusion_matrix": [
+        [
+          414,
+          204,
+          132
+        ],
+        [
+          176,
+          466,
+          108
+        ],
+        [
+          148,
+          162,
+          440
+        ]
+      ],
+      "roc_auc": 0.7749,
+      "trainable_params": 163
+    }
+  ],
+  "qnn_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8977741771529502,
+      "train_acc": 0.5989629629629629,
+      "test_acc": 0.5706666666666667
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9158568494824987,
+      "train_acc": 0.56,
+      "test_acc": 0.5355555555555556
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8829657597907369,
+      "train_acc": 0.5887407407407408,
+      "test_acc": 0.5666666666666667
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8793436028510823,
+      "train_acc": 0.6097777777777778,
+      "test_acc": 0.5804444444444444
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8797809749644291,
+      "train_acc": 0.5894814814814815,
+      "test_acc": 0.5662222222222222
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8985515437261874,
+      "train_acc": 0.5949629629629629,
+      "test_acc": 0.5706666666666667
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.9149043288799725,
+      "train_acc": 0.5725925925925925,
+      "test_acc": 0.5404444444444444
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.879161986742533,
+      "train_acc": 0.6013333333333334,
+      "test_acc": 0.5737777777777778
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.9076829317145209,
+      "train_acc": 0.5767407407407408,
+      "test_acc": 0.5551111111111111
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.8860003494923039,
+      "train_acc": 0.5905185185185186,
+      "test_acc": 0.5675555555555556
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.8864965349900433,
+      "train_acc": 0.5853333333333334,
+      "test_acc": 0.5648888888888889
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.9085324775339206,
+      "train_acc": 0.5665185185185185,
+      "test_acc": 0.5457777777777778
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.8797414046805112,
+      "train_acc": 0.6054814814814815,
+      "test_acc": 0.584
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.8883320016960206,
+      "train_acc": 0.5948148148148148,
+      "test_acc": 0.5724444444444444
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.8939033600510469,
+      "train_acc": 0.5882962962962963,
+      "test_acc": 0.5644444444444444
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.9058364353523805,
+      "train_acc": 0.589925925925926,
+      "test_acc": 0.5662222222222222
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.8863772990219139,
+      "train_acc": 0.5988148148148148,
+      "test_acc": 0.5764444444444444
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.8772855512259236,
+      "train_acc": 0.6,
+      "test_acc": 0.5742222222222222
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.8879211699247156,
+      "train_acc": 0.5865185185185186,
+      "test_acc": 0.5666666666666667
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.8896480091825413,
+      "train_acc": 0.5942222222222222,
+      "test_acc": 0.5684444444444444
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.8784776493812791,
+      "train_acc": 0.6026666666666667,
+      "test_acc": 0.5813333333333334
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.8874120470826062,
+      "train_acc": 0.5903703703703703,
+      "test_acc": 0.572
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.8746406758411932,
+      "train_acc": 0.5945185185185186,
+      "test_acc": 0.5746666666666667
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.9158525708140701,
+      "train_acc": 0.5791111111111111,
+      "test_acc": 0.5475555555555556
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.8808070895698986,
+      "train_acc": 0.6035555555555555,
+      "test_acc": 0.5817777777777777
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.8796669892846319,
+      "train_acc": 0.6016296296296296,
+      "test_acc": 0.5764444444444444
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.910134511337271,
+      "train_acc": 0.5774814814814815,
+      "test_acc": 0.5457777777777778
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.9121471359245158,
+      "train_acc": 0.5737777777777778,
+      "test_acc": 0.5648888888888889
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.8784003781764116,
+      "train_acc": 0.6008888888888889,
+      "test_acc": 0.5773333333333334
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.8809777172226442,
+      "train_acc": 0.6037037037037037,
+      "test_acc": 0.5777777777777777
+    }
+  ],
+  "vader_distribution_all_tweets": {
+    "neutral": 24588,
+    "positive": 22915,
+    "negative": 21531
+  },
+  "n_tweets_after_cleaning": 69034,
+  "full_tfidf_reference": {
+    "model": "Logistic Regression on full TF-IDF (reference, not 6-d)",
+    "accuracy": 0.6987,
+    "f1_macro": 0.6982
+  },
+  "qubit_features": "LDA-2 + SVD-4"
+}

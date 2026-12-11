@@ -1,0 +1,22 @@
+torch 2.2.2 | torchvision 0.17.2 | device: mps | CPU
+outputs -> _local/smoke_runs
+originals: ../monkeypox-skin-lesion-dataset/Original Images/Original Images 
+augmented: ../monkeypox-skin-lesion-dataset/Augmented Images/Augmented Images
+original photos: 228 (102 Monkeypox / 126 Others), patients: 162, augmented copies: 3192
+      images  monkeypox  patients
+fold                             
+0         42         18        32
+1         46         23        33
+2         43         16        33
+3         42         19        32
+4         55         26        32
+cached 3420 images in 3s
+  analytic_<Z>=cos(theta)_maxerr           2.9802322387695312e-08
+  entangling_ring_probs_err                2.9802322387695312e-08
+  norm_err                                 5.960464477539062e-07
+  autograd_vs_parameter_shift_err          1.4901161193847656e-08
+  pennylane_state_maxerr                   skipped (ModuleNotFoundError)
+quantum simulator self-tests PASSED
+QFA-Net parameters: 4.43 M total | 108 quantum-circuit parameters (2 heads x 6 qubits x 3 re-uploading layers)
+forward OK: (2, 2) | quantum attention map: (2, 2, 50, 50)
+[fold 0 seed 0] train 324 (162 originals) | val 24 | test 42

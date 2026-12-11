@@ -1,0 +1,68 @@
+raw tweets: 95246 | languages: {'en': 82824, 'pt': 2404, 'in': 1973}
+after English filter, cleaning, dedupe: 69034
+VADER label distribution (all tweets): {'neutral': 24588, 'positive': 22915, 'negative': 21531}
+  [negative -0.23] Don’t let Pfizer get away with what they’ve done! They aren’t some ethical company free of bioethics violation
+  [negative -0.90] Me: So my oldest daughter is going off to freshman year of college next week and naturally I'm part happy, par
+  [neutral 0.00] $BWV so much speculation here. Any news or hints of news and this stock goes up in a hurry $4.03 RTQ monkeypox
+  [neutral 0.00] I think its monkeypox
+  [positive 0.42] Is it true about monkeypox?
+  [positive 0.36] What was the genius? I'm just genially wondering. $Siga and monkeypox vaccine stocks dropping as monkeypox cas
+TF-IDF vocab: 5000 | SVD-300 keeps 39.6% of TF-IDF variance | qubit features: LDA-2 + SVD-4
+reference: {'model': 'Logistic Regression on full TF-IDF (reference, not 6-d)', 'accuracy': 0.6987, 'f1_macro': 0.6982}
+
+=== QNN: 6 qubits, 3 classes, train=6750 test=2250 ===
+0: ─╭AngleEmbedding(M0)─╭StronglyEntanglingLayers(M1)─┤  <Z>
+1: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤  <Z>
+2: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤  <Z>
+3: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+4: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+5: ─╰AngleEmbedding(M0)─╰StronglyEntanglingLayers(M1)─┤     
+  epoch   1  loss 0.8978  train_acc 0.599  test_acc 0.571
+  epoch   5  loss 0.8798  train_acc 0.589  test_acc 0.566
+  epoch  10  loss 0.8860  train_acc 0.591  test_acc 0.568
+  epoch  15  loss 0.8939  train_acc 0.588  test_acc 0.564
+  epoch  20  loss 0.8896  train_acc 0.594  test_acc 0.568
+  epoch  25  loss 0.8808  train_acc 0.604  test_acc 0.582
+  epoch  30  loss 0.8810  train_acc 0.604  test_acc 0.578
+
+[QNN (PennyLane VQC)]
+              precision    recall  f1-score   support
+
+    negative      0.549     0.539     0.544       750
+     neutral      0.528     0.681     0.595       750
+    positive      0.705     0.513     0.594       750
+
+    accuracy                          0.578      2250
+   macro avg      0.594     0.578     0.578      2250
+weighted avg      0.594     0.578     0.578      2250
+
+
+[Logistic Regression (classical)]
+              precision    recall  f1-score   support
+
+    negative      0.548     0.572     0.560       750
+     neutral      0.581     0.557     0.569       750
+    positive      0.623     0.621     0.622       750
+
+    accuracy                          0.584      2250
+   macro avg      0.584     0.584     0.584      2250
+weighted avg      0.584     0.584     0.584      2250
+
+
+[MLP 1x16 (classical NN)]
+              precision    recall  f1-score   support
+
+    negative      0.561     0.552     0.556       750
+     neutral      0.560     0.621     0.589       750
+    positive      0.647     0.587     0.615       750
+
+    accuracy                          0.587      2250
+   macro avg      0.589     0.587     0.587      2250
+weighted avg      0.589     0.587     0.587      2250
+
+
+Summary:
+  QNN (PennyLane VQC)                acc=0.578  f1=0.578  auc=0.7587
+  Logistic Regression (classical)    acc=0.584  f1=0.584  auc=0.7626
+  MLP 1x16 (classical NN)            acc=0.587  f1=0.587  auc=0.7749
+  Majority-class baseline            acc=0.333

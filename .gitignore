@@ -1,0 +1,15 @@
+# Python environments (recreate with requirements.txt)
+.qnn-env/
+.venv/
+QAttn_Hybrid_Monkeypox/_local/plvenv/
+QAttn_Hybrid_Monkeypox/_local/pylib/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Kaggle datasets: not redistributed, fetch with ./download_data.sh
+monkeypox-cases-countrywise-data/
+monkeypox-dataset-daily-updated/
+monkeypox-skin-lesion-dataset/
+monkeypox-tweets/
+monkeypox-*.zip

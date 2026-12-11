@@ -1,0 +1,7 @@
+pennylane==0.45.1
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.4.6
+pillow==13.0.0
+vaderSentiment==3.3.2
+matplotlib==3.11.2

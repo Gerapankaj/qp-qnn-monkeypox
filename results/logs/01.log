@@ -1,0 +1,65 @@
+raw rows: 65546
+countries in aggregate file: 129 | total confirmed: 65215 | top 5: [['United States', 24403.0], ['Brazil', 7300.0], ['Spain', 7083.0], ['France', 3934.0], ['Germany', 3590.0]]
+rows with Hospitalised label: 328 {'N': 199, 'Y': 129}
+engineered features (22): ['age', 'age_missing', 'male', 'gender_missing', 'symptoms_missing', 'sym_fever', 'sym_skin', 'sym_systemic', 'sym_severe', 'n_symptoms', 'isolated_yes', 'travel_yes', 'travel_no', 'days_since_2022', 'country_Hungary', 'country_Luxembourg', 'country_Portugal', 'country_United States', 'country_Italy', 'country_Germany', 'country_Spain', 'country_Austria']
+PCA 6 components keep 63.3% of variance
+
+=== QNN: 6 qubits, 2 classes, train=246 test=82 ===
+0: ─╭AngleEmbedding(M0)─╭StronglyEntanglingLayers(M1)─┤  <Z>
+1: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+2: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+3: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+4: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+5: ─╰AngleEmbedding(M0)─╰StronglyEntanglingLayers(M1)─┤     
+  epoch   1  loss 0.6189  train_acc 0.626  test_acc 0.622
+  epoch   5  loss 0.4332  train_acc 0.809  test_acc 0.732
+  epoch  10  loss 0.3657  train_acc 0.850  test_acc 0.805
+  epoch  15  loss 0.3389  train_acc 0.882  test_acc 0.805
+  epoch  20  loss 0.3355  train_acc 0.870  test_acc 0.793
+  epoch  25  loss 0.3166  train_acc 0.882  test_acc 0.829
+  epoch  30  loss 0.3066  train_acc 0.878  test_acc 0.841
+  epoch  35  loss 0.3020  train_acc 0.874  test_acc 0.854
+  epoch  40  loss 0.3065  train_acc 0.874  test_acc 0.829
+  epoch  45  loss 0.3012  train_acc 0.874  test_acc 0.829
+  epoch  50  loss 0.3019  train_acc 0.874  test_acc 0.829
+  epoch  55  loss 0.3269  train_acc 0.854  test_acc 0.793
+  epoch  60  loss 0.3164  train_acc 0.870  test_acc 0.817
+
+[QNN (PennyLane VQC)]
+              precision    recall  f1-score   support
+
+   not hosp.      0.843     0.860     0.851        50
+hospitalised      0.774     0.750     0.762        32
+
+    accuracy                          0.817        82
+   macro avg      0.809     0.805     0.807        82
+weighted avg      0.816     0.817     0.817        82
+
+
+[Logistic Regression (classical)]
+              precision    recall  f1-score   support
+
+   not hosp.      0.758     0.940     0.839        50
+hospitalised      0.850     0.531     0.654        32
+
+    accuracy                          0.780        82
+   macro avg      0.804     0.736     0.747        82
+weighted avg      0.794     0.780     0.767        82
+
+
+[MLP 1x16 (classical NN)]
+              precision    recall  f1-score   support
+
+   not hosp.      0.770     0.940     0.847        50
+hospitalised      0.857     0.562     0.679        32
+
+    accuracy                          0.793        82
+   macro avg      0.814     0.751     0.763        82
+weighted avg      0.804     0.793     0.781        82
+
+
+Summary:
+  QNN (PennyLane VQC)                acc=0.817  f1=0.807  auc=0.8919
+  Logistic Regression (classical)    acc=0.780  f1=0.747  auc=0.8419
+  MLP 1x16 (classical NN)            acc=0.793  f1=0.763  auc=0.8225
+  Majority-class baseline            acc=0.610

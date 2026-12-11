@@ -1,0 +1,229 @@
+path,name,label,patient,photo,aug,fold
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M01_01.jpg,M01_01.jpg,1,M01,M01_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M01_02.jpg,M01_02.jpg,1,M01,M01_02,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M01_03.jpg,M01_03.jpg,1,M01,M01_03,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M01_04.jpg,M01_04.jpg,1,M01,M01_04,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M02_01.jpg,M02_01.jpg,1,M02,M02_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M02_02.jpg,M02_02.jpg,1,M02,M02_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M03_01.jpg,M03_01.jpg,1,M03,M03_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M04_01.jpg,M04_01.jpg,1,M04,M04_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M05_01.jpg,M05_01.jpg,1,M05,M05_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M05_02.jpg,M05_02.jpg,1,M05,M05_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M06_01.jpg,M06_01.jpg,1,M06,M06_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M06_02.jpg,M06_02.jpg,1,M06,M06_02,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M07_01.jpg,M07_01.jpg,1,M07,M07_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M08_01.jpg,M08_01.jpg,1,M08,M08_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M09_01.jpg,M09_01.jpg,1,M09,M09_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M09_02.jpg,M09_02.jpg,1,M09,M09_02,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M09_03.jpg,M09_03.jpg,1,M09,M09_03,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M09_04.jpg,M09_04.jpg,1,M09,M09_04,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M10_01.jpg,M10_01.jpg,1,M10,M10_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M10_02.jpg,M10_02.jpg,1,M10,M10_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M11_01.jpg,M11_01.jpg,1,M11,M11_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M12_01.jpg,M12_01.jpg,1,M12,M12_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M13_01.jpg,M13_01.jpg,1,M13,M13_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M14_01.jpg,M14_01.jpg,1,M14,M14_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M15_01.jpg,M15_01.jpg,1,M15,M15_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M16_01.jpg,M16_01.jpg,1,M16,M16_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M17_01.jpg,M17_01.jpg,1,M17,M17_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M17_02.jpg,M17_02.jpg,1,M17,M17_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M18_01.jpg,M18_01.jpg,1,M18,M18_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M18_02.jpg,M18_02.jpg,1,M18,M18_02,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M19_01.jpg,M19_01.jpg,1,M19,M19_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M19_02.jpg,M19_02.jpg,1,M19,M19_02,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M20_01.jpg,M20_01.jpg,1,M20,M20_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M20_02.jpg,M20_02.jpg,1,M20,M20_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M21_01.jpg,M21_01.jpg,1,M21,M21_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M21_02.jpg,M21_02.jpg,1,M21,M21_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M22_01.jpg,M22_01.jpg,1,M22,M22_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M23_01.jpg,M23_01.jpg,1,M23,M23_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M24_01.jpg,M24_01.jpg,1,M24,M24_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M24_02.jpg,M24_02.jpg,1,M24,M24_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M25_01.jpg,M25_01.jpg,1,M25,M25_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M25_02.jpg,M25_02.jpg,1,M25,M25_02,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M26_01.jpg,M26_01.jpg,1,M26,M26_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M26_02.jpg,M26_02.jpg,1,M26,M26_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M27_01.jpg,M27_01.jpg,1,M27,M27_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M28_01.jpg,M28_01.jpg,1,M28,M28_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M28_02.jpg,M28_02.jpg,1,M28,M28_02,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M28_03.jpg,M28_03.jpg,1,M28,M28_03,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M28_04.jpg,M28_04.jpg,1,M28,M28_04,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M29_01.jpg,M29_01.jpg,1,M29,M29_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M29_02.jpg,M29_02.jpg,1,M29,M29_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M30_01.jpg,M30_01.jpg,1,M30,M30_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M30_02.jpg,M30_02.jpg,1,M30,M30_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M31_01.jpg,M31_01.jpg,1,M31,M31_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M31_02.jpg,M31_02.jpg,1,M31,M31_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M32_01.jpg,M32_01.jpg,1,M32,M32_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M32_02.jpg,M32_02.jpg,1,M32,M32_02,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M32_03.jpg,M32_03.jpg,1,M32,M32_03,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M32_04.jpg,M32_04.jpg,1,M32,M32_04,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M33_01.jpg,M33_01.jpg,1,M33,M33_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M33_02.jpg,M33_02.jpg,1,M33,M33_02,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M34_01.jpg,M34_01.jpg,1,M34,M34_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M34_02.jpg,M34_02.jpg,1,M34,M34_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M34_03.jpg,M34_03.jpg,1,M34,M34_03,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M34_04.jpg,M34_04.jpg,1,M34,M34_04,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M35_01.jpg,M35_01.jpg,1,M35,M35_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M35_02.jpg,M35_02.jpg,1,M35,M35_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M36_01.jpg,M36_01.jpg,1,M36,M36_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M37_01.jpg,M37_01.jpg,1,M37,M37_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M38_01.jpg,M38_01.jpg,1,M38,M38_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M38_02.jpg,M38_02.jpg,1,M38,M38_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M39_01.jpg,M39_01.jpg,1,M39,M39_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M39_02.jpg,M39_02.jpg,1,M39,M39_02,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M40_01.jpg,M40_01.jpg,1,M40,M40_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M40_02.jpg,M40_02.jpg,1,M40,M40_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M40_03.jpg,M40_03.jpg,1,M40,M40_03,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M41_01.jpg,M41_01.jpg,1,M41,M41_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M42_01.jpg,M42_01.jpg,1,M42,M42_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M42_02.jpg,M42_02.jpg,1,M42,M42_02,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M43_01.jpg,M43_01.jpg,1,M43,M43_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M43_02.jpg,M43_02.jpg,1,M43,M43_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M43_03.jpg,M43_03.jpg,1,M43,M43_03,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M44_01.jpg,M44_01.jpg,1,M44,M44_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M45_01.jpg,M45_01.jpg,1,M45,M45_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M46_01.jpg,M46_01.jpg,1,M46,M46_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M46_02.jpg,M46_02.jpg,1,M46,M46_02,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M47_01.jpg,M47_01.jpg,1,M47,M47_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M48_01.jpg,M48_01.jpg,1,M48,M48_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M48_02.jpg,M48_02.jpg,1,M48,M48_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M48_03.jpg,M48_03.jpg,1,M48,M48_03,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M49_01.jpg,M49_01.jpg,1,M49,M49_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M49_02.jpg,M49_02.jpg,1,M49,M49_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M49_03.jpg,M49_03.jpg,1,M49,M49_03,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M50_01.jpg,M50_01.jpg,1,M50,M50_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M50_02.jpg,M50_02.jpg,1,M50,M50_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M50_03.jpg,M50_03.jpg,1,M50,M50_03,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M51_01.jpg,M51_01.jpg,1,M51,M51_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M51_02.jpg,M51_02.jpg,1,M51,M51_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M52_01.jpg,M52_01.jpg,1,M52,M52_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M53_01.jpg,M53_01.jpg,1,M53,M53_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M54_01.jpg,M54_01.jpg,1,M54,M54_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Monkey Pox/M55_01.jpg,M55_01.jpg,1,M55,M55_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM01_01.jpg,NM01_01.jpg,0,NM01,NM01_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM02_01.jpg,NM02_01.jpg,0,NM02,NM02_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM03_01.jpg,NM03_01.jpg,0,NM03,NM03_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM04_01.jpg,NM04_01.jpg,0,NM04,NM04_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM05_01.jpg,NM05_01.jpg,0,NM05,NM05_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM06_01.jpg,NM06_01.jpg,0,NM06,NM06_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM07_01.jpg,NM07_01.jpg,0,NM07,NM07_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM08_01.jpg,NM08_01.jpg,0,NM08,NM08_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM09_01.jpg,NM09_01.jpg,0,NM09,NM09_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM100_01.jpg,NM100_01.jpg,0,NM100,NM100_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM101_01.jpg,NM101_01.jpg,0,NM101,NM101_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM101_02.jpg,NM101_02.jpg,0,NM101,NM101_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM102_01.jpg,NM102_01.jpg,0,NM102,NM102_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM103_01.jpg,NM103_01.jpg,0,NM103,NM103_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM103_02.jpg,NM103_02.jpg,0,NM103,NM103_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM104_01.jpg,NM104_01.jpg,0,NM104,NM104_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM105_01.jpg,NM105_01.jpg,0,NM105,NM105_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM106_01.jpg,NM106_01.jpg,0,NM106,NM106_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM107_01.jpg,NM107_01.jpg,0,NM107,NM107_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM108_01.jpg,NM108_01.jpg,0,NM108,NM108_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM109_01.jpg,NM109_01.jpg,0,NM109,NM109_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM10_01.jpg,NM10_01.jpg,0,NM10,NM10_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM110_01.jpg,NM110_01.jpg,0,NM110,NM110_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM11_01.jpg,NM11_01.jpg,0,NM11,NM11_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM12_01.jpg,NM12_01.jpg,0,NM12,NM12_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM13_01.jpg,NM13_01.jpg,0,NM13,NM13_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM14_01.jpg,NM14_01.jpg,0,NM14,NM14_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM15_01.jpg,NM15_01.jpg,0,NM15,NM15_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM15_02.jpg,NM15_02.jpg,0,NM15,NM15_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM17_01.jpg,NM17_01.jpg,0,NM17,NM17_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM18_01.jpg,NM18_01.jpg,0,NM18,NM18_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM19_01.jpg,NM19_01.jpg,0,NM19,NM19_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM20_01.jpg,NM20_01.jpg,0,NM20,NM20_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM21_01.jpg,NM21_01.jpg,0,NM21,NM21_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM22_01.jpg,NM22_01.jpg,0,NM22,NM22_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM23_01.jpg,NM23_01.jpg,0,NM23,NM23_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM24_01.jpg,NM24_01.jpg,0,NM24,NM24_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM25_01.jpg,NM25_01.jpg,0,NM25,NM25_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM26_01.jpg,NM26_01.jpg,0,NM26,NM26_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM27_01.jpg,NM27_01.jpg,0,NM27,NM27_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM28_01.jpg,NM28_01.jpg,0,NM28,NM28_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM29_01.jpg,NM29_01.jpg,0,NM29,NM29_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM30_01.jpg,NM30_01.jpg,0,NM30,NM30_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM31_01.jpg,NM31_01.jpg,0,NM31,NM31_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM32_01.jpg,NM32_01.jpg,0,NM32,NM32_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM33_01.jpg,NM33_01.jpg,0,NM33,NM33_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM33_02.jpg,NM33_02.jpg,0,NM33,NM33_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM35_01.jpg,NM35_01.jpg,0,NM35,NM35_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM36_01.jpg,NM36_01.jpg,0,NM36,NM36_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM37_01.jpg,NM37_01.jpg,0,NM37,NM37_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM38_01.jpg,NM38_01.jpg,0,NM38,NM38_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM39_01.jpg,NM39_01.jpg,0,NM39,NM39_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM40_01.jpg,NM40_01.jpg,0,NM40,NM40_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM41_01.jpg,NM41_01.jpg,0,NM41,NM41_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM41_02.jpg,NM41_02.jpg,0,NM41,NM41_02,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM42_01.jpg,NM42_01.jpg,0,NM42,NM42_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM43_01.jpg,NM43_01.jpg,0,NM43,NM43_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM43_02.jpg,NM43_02.jpg,0,NM43,NM43_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM43_03.jpg,NM43_03.jpg,0,NM43,NM43_03,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM43_04.jpg,NM43_04.jpg,0,NM43,NM43_04,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM43_05.jpg,NM43_05.jpg,0,NM43,NM43_05,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM44_01.jpg,NM44_01.jpg,0,NM44,NM44_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM45_01.jpg,NM45_01.jpg,0,NM45,NM45_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM45_02.jpg,NM45_02.jpg,0,NM45,NM45_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM46_01.jpg,NM46_01.jpg,0,NM46,NM46_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM47_01.jpg,NM47_01.jpg,0,NM47,NM47_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM47_02.jpg,NM47_02.jpg,0,NM47,NM47_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM48_01.jpg,NM48_01.jpg,0,NM48,NM48_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM49_01.jpg,NM49_01.jpg,0,NM49,NM49_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM50_01.jpg,NM50_01.jpg,0,NM50,NM50_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM51_01.jpg,NM51_01.jpg,0,NM51,NM51_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM52_01.jpg,NM52_01.jpg,0,NM52,NM52_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM53_01.jpg,NM53_01.jpg,0,NM53,NM53_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM54_01.jpg,NM54_01.jpg,0,NM54,NM54_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM54_02.jpg,NM54_02.jpg,0,NM54,NM54_02,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM55_01.jpg,NM55_01.jpg,0,NM55,NM55_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM55_02.jpg,NM55_02.jpg,0,NM55,NM55_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM56_01.jpg,NM56_01.jpg,0,NM56,NM56_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM56_02.jpg,NM56_02.jpg,0,NM56,NM56_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM57_01.jpg,NM57_01.jpg,0,NM57,NM57_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM57_02.jpg,NM57_02.jpg,0,NM57,NM57_02,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM58_01.jpg,NM58_01.jpg,0,NM58,NM58_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM58_02.jpg,NM58_02.jpg,0,NM58,NM58_02,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM59_01.jpg,NM59_01.jpg,0,NM59,NM59_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM60_01.jpg,NM60_01.jpg,0,NM60,NM60_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM61_01.jpg,NM61_01.jpg,0,NM61,NM61_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM62_01.jpg,NM62_01.jpg,0,NM62,NM62_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM63_01.jpg,NM63_01.jpg,0,NM63,NM63_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM64_01.jpg,NM64_01.jpg,0,NM64,NM64_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM65_01.jpg,NM65_01.jpg,0,NM65,NM65_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM66_01.jpg,NM66_01.jpg,0,NM66,NM66_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM67_01.jpg,NM67_01.jpg,0,NM67,NM67_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM68_01.jpg,NM68_01.jpg,0,NM68,NM68_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM69_01.jpg,NM69_01.jpg,0,NM69,NM69_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM70_01.jpg,NM70_01.jpg,0,NM70,NM70_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM71_01.jpg,NM71_01.jpg,0,NM71,NM71_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM72_01.jpg,NM72_01.jpg,0,NM72,NM72_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM73_01.jpg,NM73_01.jpg,0,NM73,NM73_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM74_01.jpg,NM74_01.jpg,0,NM74,NM74_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM75_01.jpg,NM75_01.jpg,0,NM75,NM75_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM76_01.jpg,NM76_01.jpg,0,NM76,NM76_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM77_01.jpg,NM77_01.jpg,0,NM77,NM77_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM78_01.jpg,NM78_01.jpg,0,NM78,NM78_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM79_01.jpg,NM79_01.jpg,0,NM79,NM79_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM80_01.jpg,NM80_01.jpg,0,NM80,NM80_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM81_01.jpg,NM81_01.jpg,0,NM81,NM81_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM82_01.jpg,NM82_01.jpg,0,NM82,NM82_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM83_01.jpg,NM83_01.jpg,0,NM83,NM83_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM84_01.jpg,NM84_01.jpg,0,NM84,NM84_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM85_01.jpg,NM85_01.jpg,0,NM85,NM85_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM86_01.jpg,NM86_01.jpg,0,NM86,NM86_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM87_01.jpg,NM87_01.jpg,0,NM87,NM87_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM88_01.jpg,NM88_01.jpg,0,NM88,NM88_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM89_01.jpg,NM89_01.jpg,0,NM89,NM89_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM90_01.jpg,NM90_01.jpg,0,NM90,NM90_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM91_01.jpg,NM91_01.jpg,0,NM91,NM91_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM91_02.jpg,NM91_02.jpg,0,NM91,NM91_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM93_01.jpg,NM93_01.jpg,0,NM93,NM93_01,False,3
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM94_01.jpg,NM94_01.jpg,0,NM94,NM94_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM95_01.jpg,NM95_01.jpg,0,NM95,NM95_01,False,4
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM96_01.jpg,NM96_01.jpg,0,NM96,NM96_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM97_01.jpg,NM97_01.jpg,0,NM97,NM97_01,False,0
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM98_01.jpg,NM98_01.jpg,0,NM98,NM98_01,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM98_02.jpg,NM98_02.jpg,0,NM98,NM98_02,False,2
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM99_01.jpg,NM99_01.jpg,0,NM99,NM99_01,False,1
+../monkeypox-skin-lesion-dataset/Original Images/Original Images/Others/NM99_02.jpg,NM99_02.jpg,0,NM99,NM99_02,False,1

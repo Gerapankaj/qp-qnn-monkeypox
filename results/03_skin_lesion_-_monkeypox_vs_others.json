@@ -1,0 +1,369 @@
+{
+  "dataset": "03 Skin Lesion - Monkeypox vs Others",
+  "labels": [
+    "others",
+    "monkeypox"
+  ],
+  "evaluation": "5-fold patient-grouped CV; test = original photos of unseen patients",
+  "n_qubits": 8,
+  "majority_class_baseline_acc": 0.5527,
+  "summary": [
+    {
+      "model": "QNN (PennyLane VQC)",
+      "accuracy_mean": 0.6323,
+      "f1_macro_mean": 0.6246,
+      "roc_auc_mean": 0.6515,
+      "accuracy_std": 0.088,
+      "f1_macro_std": 0.0877,
+      "roc_auc_std": 0.0946,
+      "confusion_matrix": [
+        [
+          86,
+          40
+        ],
+        [
+          44,
+          58
+        ]
+      ],
+      "trainable_params": 74
+    },
+    {
+      "model": "Logistic Regression (classical)",
+      "accuracy_mean": 0.6232,
+      "f1_macro_mean": 0.6081,
+      "roc_auc_mean": 0.6534,
+      "accuracy_std": 0.059,
+      "f1_macro_std": 0.0579,
+      "roc_auc_std": 0.1094,
+      "confusion_matrix": [
+        [
+          93,
+          33
+        ],
+        [
+          53,
+          49
+        ]
+      ],
+      "trainable_params": 9
+    },
+    {
+      "model": "MLP 1x16 (classical NN)",
+      "accuracy_mean": 0.6232,
+      "f1_macro_mean": 0.612,
+      "roc_auc_mean": 0.6565,
+      "accuracy_std": 0.0697,
+      "f1_macro_std": 0.0696,
+      "roc_auc_std": 0.1034,
+      "confusion_matrix": [
+        [
+          90,
+          36
+        ],
+        [
+          50,
+          52
+        ]
+      ],
+      "trainable_params": 161
+    }
+  ],
+  "per_fold": [
+    {
+      "fold": 1,
+      "n_train": 1274,
+      "n_test": 46,
+      "results": [
+        {
+          "model": "QNN (PennyLane VQC)",
+          "accuracy": 0.587,
+          "f1_macro": 0.5868,
+          "confusion_matrix": [
+            [
+              13,
+              12
+            ],
+            [
+              7,
+              14
+            ]
+          ],
+          "roc_auc": 0.5962,
+          "train_seconds": 66.7,
+          "trainable_params": 74
+        },
+        {
+          "model": "Logistic Regression (classical)",
+          "accuracy": 0.587,
+          "f1_macro": 0.582,
+          "confusion_matrix": [
+            [
+              16,
+              9
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "roc_auc": 0.5943,
+          "trainable_params": 9
+        },
+        {
+          "model": "MLP 1x16 (classical NN)",
+          "accuracy": 0.587,
+          "f1_macro": 0.582,
+          "confusion_matrix": [
+            [
+              16,
+              9
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "roc_auc": 0.5905,
+          "trainable_params": 161
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "n_train": 1274,
+      "n_test": 46,
+      "results": [
+        {
+          "model": "QNN (PennyLane VQC)",
+          "accuracy": 0.5435,
+          "f1_macro": 0.538,
+          "confusion_matrix": [
+            [
+              15,
+              11
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "roc_auc": 0.5962,
+          "train_seconds": 66.7,
+          "trainable_params": 74
+        },
+        {
+          "model": "Logistic Regression (classical)",
+          "accuracy": 0.5652,
+          "f1_macro": 0.5517,
+          "confusion_matrix": [
+            [
+              17,
+              9
+            ],
+            [
+              11,
+              9
+            ]
+          ],
+          "roc_auc": 0.5808,
+          "trainable_params": 9
+        },
+        {
+          "model": "MLP 1x16 (classical NN)",
+          "accuracy": 0.5652,
+          "f1_macro": 0.5577,
+          "confusion_matrix": [
+            [
+              16,
+              10
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "roc_auc": 0.5827,
+          "trainable_params": 161
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "n_train": 1281,
+      "n_test": 45,
+      "results": [
+        {
+          "model": "QNN (PennyLane VQC)",
+          "accuracy": 0.8,
+          "f1_macro": 0.7935,
+          "confusion_matrix": [
+            [
+              22,
+              3
+            ],
+            [
+              6,
+              14
+            ]
+          ],
+          "roc_auc": 0.84,
+          "train_seconds": 68.4,
+          "trainable_params": 74
+        },
+        {
+          "model": "Logistic Regression (classical)",
+          "accuracy": 0.7333,
+          "f1_macro": 0.7164,
+          "confusion_matrix": [
+            [
+              22,
+              3
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "roc_auc": 0.868,
+          "trainable_params": 9
+        },
+        {
+          "model": "MLP 1x16 (classical NN)",
+          "accuracy": 0.7556,
+          "f1_macro": 0.7429,
+          "confusion_matrix": [
+            [
+              22,
+              3
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "roc_auc": 0.86,
+          "trainable_params": 161
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "n_train": 1281,
+      "n_test": 45,
+      "results": [
+        {
+          "model": "QNN (PennyLane VQC)",
+          "accuracy": 0.6222,
+          "f1_macro": 0.6026,
+          "confusion_matrix": [
+            [
+              19,
+              6
+            ],
+            [
+              11,
+              9
+            ]
+          ],
+          "roc_auc": 0.608,
+          "train_seconds": 68.1,
+          "trainable_params": 74
+        },
+        {
+          "model": "Logistic Regression (classical)",
+          "accuracy": 0.6,
+          "f1_macro": 0.5746,
+          "confusion_matrix": [
+            [
+              19,
+              6
+            ],
+            [
+              12,
+              8
+            ]
+          ],
+          "roc_auc": 0.584,
+          "trainable_params": 9
+        },
+        {
+          "model": "MLP 1x16 (classical NN)",
+          "accuracy": 0.5778,
+          "f1_macro": 0.5558,
+          "confusion_matrix": [
+            [
+              18,
+              7
+            ],
+            [
+              12,
+              8
+            ]
+          ],
+          "roc_auc": 0.634,
+          "trainable_params": 161
+        }
+      ]
+    },
+    {
+      "fold": 5,
+      "n_train": 1274,
+      "n_test": 46,
+      "results": [
+        {
+          "model": "QNN (PennyLane VQC)",
+          "accuracy": 0.6087,
+          "f1_macro": 0.6019,
+          "confusion_matrix": [
+            [
+              17,
+              8
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "roc_auc": 0.6171,
+          "train_seconds": 66.7,
+          "trainable_params": 74
+        },
+        {
+          "model": "Logistic Regression (classical)",
+          "accuracy": 0.6304,
+          "f1_macro": 0.6157,
+          "confusion_matrix": [
+            [
+              19,
+              6
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          "roc_auc": 0.64,
+          "trainable_params": 9
+        },
+        {
+          "model": "MLP 1x16 (classical NN)",
+          "accuracy": 0.6304,
+          "f1_macro": 0.6217,
+          "confusion_matrix": [
+            [
+              18,
+              7
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "roc_auc": 0.6152,
+          "trainable_params": 161
+        }
+      ]
+    }
+  ]
+}

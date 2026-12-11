@@ -1,0 +1,7 @@
+{
+  "analytic_<Z>=cos(theta)_maxerr": 2.9802322387695312e-08,
+  "entangling_ring_probs_err": 2.9802322387695312e-08,
+  "norm_err": 5.960464477539062e-07,
+  "autograd_vs_parameter_shift_err": 1.4901161193847656e-08,
+  "pennylane_state_maxerr": "skipped (ModuleNotFoundError)"
+}

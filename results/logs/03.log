@@ -1,0 +1,294 @@
+original photos: 228 | augmented photos: 3192
+raw feature length per image: 3120
+patients: 162
+
+######## fold 1/5: train 1274 imgs (orig+aug), test 46 original photos, PCA-8 keeps 77.3% ########
+
+=== QNN: 8 qubits, 2 classes, train=1274 test=46 ===
+0: ─╭AngleEmbedding(M0)─╭StronglyEntanglingLayers(M1)─┤  <Z>
+1: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+2: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+3: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+4: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+5: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+6: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+7: ─╰AngleEmbedding(M0)─╰StronglyEntanglingLayers(M1)─┤     
+  epoch   1  loss 0.6267  train_acc 0.681  test_acc 0.565
+  epoch   5  loss 0.6152  train_acc 0.662  test_acc 0.565
+  epoch  10  loss 0.5866  train_acc 0.690  test_acc 0.543
+  epoch  15  loss 0.5845  train_acc 0.696  test_acc 0.500
+  epoch  20  loss 0.5917  train_acc 0.692  test_acc 0.609
+  epoch  25  loss 0.5878  train_acc 0.696  test_acc 0.587
+
+[QNN (PennyLane VQC)]
+              precision    recall  f1-score   support
+
+      others      0.650     0.520     0.578        25
+   monkeypox      0.538     0.667     0.596        21
+
+    accuracy                          0.587        46
+   macro avg      0.594     0.593     0.587        46
+weighted avg      0.599     0.587     0.586        46
+
+
+[Logistic Regression (classical)]
+              precision    recall  f1-score   support
+
+      others      0.615     0.640     0.627        25
+   monkeypox      0.550     0.524     0.537        21
+
+    accuracy                          0.587        46
+   macro avg      0.583     0.582     0.582        46
+weighted avg      0.586     0.587     0.586        46
+
+
+[MLP 1x16 (classical NN)]
+              precision    recall  f1-score   support
+
+      others      0.615     0.640     0.627        25
+   monkeypox      0.550     0.524     0.537        21
+
+    accuracy                          0.587        46
+   macro avg      0.583     0.582     0.582        46
+weighted avg      0.586     0.587     0.586        46
+
+
+Summary:
+  QNN (PennyLane VQC)                acc=0.587  f1=0.587  auc=0.5962
+  Logistic Regression (classical)    acc=0.587  f1=0.582  auc=0.5943
+  MLP 1x16 (classical NN)            acc=0.587  f1=0.582  auc=0.5905
+  Majority-class baseline            acc=0.543
+
+######## fold 2/5: train 1274 imgs (orig+aug), test 46 original photos, PCA-8 keeps 77.5% ########
+
+=== QNN: 8 qubits, 2 classes, train=1274 test=46 ===
+0: ─╭AngleEmbedding(M0)─╭StronglyEntanglingLayers(M1)─┤  <Z>
+1: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+2: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+3: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+4: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+5: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+6: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+7: ─╰AngleEmbedding(M0)─╰StronglyEntanglingLayers(M1)─┤     
+  epoch   1  loss 0.6321  train_acc 0.654  test_acc 0.587
+  epoch   5  loss 0.6168  train_acc 0.660  test_acc 0.630
+  epoch  10  loss 0.6018  train_acc 0.665  test_acc 0.478
+  epoch  15  loss 0.6023  train_acc 0.683  test_acc 0.630
+  epoch  20  loss 0.5923  train_acc 0.698  test_acc 0.609
+  epoch  25  loss 0.5905  train_acc 0.684  test_acc 0.543
+
+[QNN (PennyLane VQC)]
+              precision    recall  f1-score   support
+
+      others      0.600     0.577     0.588        26
+   monkeypox      0.476     0.500     0.488        20
+
+    accuracy                          0.543        46
+   macro avg      0.538     0.538     0.538        46
+weighted avg      0.546     0.543     0.545        46
+
+
+[Logistic Regression (classical)]
+              precision    recall  f1-score   support
+
+      others      0.607     0.654     0.630        26
+   monkeypox      0.500     0.450     0.474        20
+
+    accuracy                          0.565        46
+   macro avg      0.554     0.552     0.552        46
+weighted avg      0.561     0.565     0.562        46
+
+
+[MLP 1x16 (classical NN)]
+              precision    recall  f1-score   support
+
+      others      0.615     0.615     0.615        26
+   monkeypox      0.500     0.500     0.500        20
+
+    accuracy                          0.565        46
+   macro avg      0.558     0.558     0.558        46
+weighted avg      0.565     0.565     0.565        46
+
+
+Summary:
+  QNN (PennyLane VQC)                acc=0.543  f1=0.538  auc=0.5962
+  Logistic Regression (classical)    acc=0.565  f1=0.552  auc=0.5808
+  MLP 1x16 (classical NN)            acc=0.565  f1=0.558  auc=0.5827
+  Majority-class baseline            acc=0.565
+
+######## fold 3/5: train 1281 imgs (orig+aug), test 45 original photos, PCA-8 keeps 76.0% ########
+
+=== QNN: 8 qubits, 2 classes, train=1281 test=45 ===
+0: ─╭AngleEmbedding(M0)─╭StronglyEntanglingLayers(M1)─┤  <Z>
+1: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+2: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+3: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+4: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+5: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+6: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+7: ─╰AngleEmbedding(M0)─╰StronglyEntanglingLayers(M1)─┤     
+  epoch   1  loss 0.6488  train_acc 0.634  test_acc 0.778
+  epoch   5  loss 0.6557  train_acc 0.628  test_acc 0.756
+  epoch  10  loss 0.6318  train_acc 0.649  test_acc 0.733
+  epoch  15  loss 0.6374  train_acc 0.622  test_acc 0.733
+  epoch  20  loss 0.6288  train_acc 0.658  test_acc 0.756
+  epoch  25  loss 0.6281  train_acc 0.649  test_acc 0.800
+
+[QNN (PennyLane VQC)]
+              precision    recall  f1-score   support
+
+      others      0.786     0.880     0.830        25
+   monkeypox      0.824     0.700     0.757        20
+
+    accuracy                          0.800        45
+   macro avg      0.805     0.790     0.793        45
+weighted avg      0.803     0.800     0.798        45
+
+
+[Logistic Regression (classical)]
+              precision    recall  f1-score   support
+
+      others      0.710     0.880     0.786        25
+   monkeypox      0.786     0.550     0.647        20
+
+    accuracy                          0.733        45
+   macro avg      0.748     0.715     0.716        45
+weighted avg      0.743     0.733     0.724        45
+
+
+[MLP 1x16 (classical NN)]
+              precision    recall  f1-score   support
+
+      others      0.733     0.880     0.800        25
+   monkeypox      0.800     0.600     0.686        20
+
+    accuracy                          0.756        45
+   macro avg      0.767     0.740     0.743        45
+weighted avg      0.763     0.756     0.749        45
+
+
+Summary:
+  QNN (PennyLane VQC)                acc=0.800  f1=0.793  auc=0.84
+  Logistic Regression (classical)    acc=0.733  f1=0.716  auc=0.868
+  MLP 1x16 (classical NN)            acc=0.756  f1=0.743  auc=0.86
+  Majority-class baseline            acc=0.556
+
+######## fold 4/5: train 1281 imgs (orig+aug), test 45 original photos, PCA-8 keeps 76.3% ########
+
+=== QNN: 8 qubits, 2 classes, train=1281 test=45 ===
+0: ─╭AngleEmbedding(M0)─╭StronglyEntanglingLayers(M1)─┤  <Z>
+1: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+2: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+3: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+4: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+5: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+6: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+7: ─╰AngleEmbedding(M0)─╰StronglyEntanglingLayers(M1)─┤     
+  epoch   1  loss 0.6250  train_acc 0.685  test_acc 0.622
+  epoch   5  loss 0.6334  train_acc 0.648  test_acc 0.578
+  epoch  10  loss 0.6281  train_acc 0.699  test_acc 0.622
+  epoch  15  loss 0.6033  train_acc 0.682  test_acc 0.600
+  epoch  20  loss 0.6034  train_acc 0.688  test_acc 0.600
+  epoch  25  loss 0.6021  train_acc 0.698  test_acc 0.622
+
+[QNN (PennyLane VQC)]
+              precision    recall  f1-score   support
+
+      others      0.633     0.760     0.691        25
+   monkeypox      0.600     0.450     0.514        20
+
+    accuracy                          0.622        45
+   macro avg      0.617     0.605     0.603        45
+weighted avg      0.619     0.622     0.612        45
+
+
+[Logistic Regression (classical)]
+              precision    recall  f1-score   support
+
+      others      0.613     0.760     0.679        25
+   monkeypox      0.571     0.400     0.471        20
+
+    accuracy                          0.600        45
+   macro avg      0.592     0.580     0.575        45
+weighted avg      0.594     0.600     0.586        45
+
+
+[MLP 1x16 (classical NN)]
+              precision    recall  f1-score   support
+
+      others      0.600     0.720     0.655        25
+   monkeypox      0.533     0.400     0.457        20
+
+    accuracy                          0.578        45
+   macro avg      0.567     0.560     0.556        45
+weighted avg      0.570     0.578     0.567        45
+
+
+Summary:
+  QNN (PennyLane VQC)                acc=0.622  f1=0.603  auc=0.608
+  Logistic Regression (classical)    acc=0.600  f1=0.575  auc=0.584
+  MLP 1x16 (classical NN)            acc=0.578  f1=0.556  auc=0.634
+  Majority-class baseline            acc=0.556
+
+######## fold 5/5: train 1274 imgs (orig+aug), test 46 original photos, PCA-8 keeps 76.1% ########
+
+=== QNN: 8 qubits, 2 classes, train=1274 test=46 ===
+0: ─╭AngleEmbedding(M0)─╭StronglyEntanglingLayers(M1)─┤  <Z>
+1: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+2: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+3: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+4: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+5: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+6: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤     
+7: ─╰AngleEmbedding(M0)─╰StronglyEntanglingLayers(M1)─┤     
+  epoch   1  loss 0.6345  train_acc 0.648  test_acc 0.609
+  epoch   5  loss 0.6075  train_acc 0.673  test_acc 0.587
+  epoch  10  loss 0.5901  train_acc 0.675  test_acc 0.587
+  epoch  15  loss 0.5892  train_acc 0.672  test_acc 0.565
+  epoch  20  loss 0.5846  train_acc 0.676  test_acc 0.565
+  epoch  25  loss 0.5913  train_acc 0.666  test_acc 0.609
+
+[QNN (PennyLane VQC)]
+              precision    recall  f1-score   support
+
+      others      0.630     0.680     0.654        25
+   monkeypox      0.579     0.524     0.550        21
+
+    accuracy                          0.609        46
+   macro avg      0.604     0.602     0.602        46
+weighted avg      0.606     0.609     0.606        46
+
+
+[Logistic Regression (classical)]
+              precision    recall  f1-score   support
+
+      others      0.633     0.760     0.691        25
+   monkeypox      0.625     0.476     0.541        21
+
+    accuracy                          0.630        46
+   macro avg      0.629     0.618     0.616        46
+weighted avg      0.630     0.630     0.622        46
+
+
+[MLP 1x16 (classical NN)]
+              precision    recall  f1-score   support
+
+      others      0.643     0.720     0.679        25
+   monkeypox      0.611     0.524     0.564        21
+
+    accuracy                          0.630        46
+   macro avg      0.627     0.622     0.622        46
+weighted avg      0.628     0.630     0.627        46
+
+
+Summary:
+  QNN (PennyLane VQC)                acc=0.609  f1=0.602  auc=0.6171
+  Logistic Regression (classical)    acc=0.630  f1=0.616  auc=0.64
+  MLP 1x16 (classical NN)            acc=0.630  f1=0.622  auc=0.6152
+  Majority-class baseline            acc=0.543
+
+===== 5-fold CV summary (mean +- std) =====
+  QNN (PennyLane VQC)                acc=0.632+-0.088  f1=0.625  auc=0.651
+  Logistic Regression (classical)    acc=0.623+-0.059  f1=0.608  auc=0.653
+  MLP 1x16 (classical NN)            acc=0.623+-0.070  f1=0.612  auc=0.656
+  Majority-class baseline            acc=0.553
