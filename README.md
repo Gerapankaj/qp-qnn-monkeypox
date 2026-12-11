@@ -74,3 +74,7 @@ Each dataset is subject to its own licence on Kaggle. The data dates from 2022.
 - The tweet model learns to imitate VADER's scores, not human judgement.
 - Test sets are small (82 to 2,250 samples), so differences of a few points between models are not statistically meaningful.
 - This is a research and learning project, **not a medical diagnostic tool**.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The datasets are not covered by it: each keeps its own licence on Kaggle.
